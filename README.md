@@ -1,3 +1,7 @@
+<img width="226" height="403" alt="20260822_145006" src="https://github.com/user-attachments/assets/b711abeb-b76c-442d-bb1c-9e0437772a4f" />   
+<img width="226" height="403" alt="20260822_145154" src="https://github.com/user-attachments/assets/6126206f-7953-4efb-9a37-8968c3fc88b2" />
+
+
 # 📺 YouTube 2012 Legacy para Android Antigo
 
 Este repositório armazena uma modificação visual e de tradução baseada no projeto **notPipe** (sucessor do descontinuado *NoTube*), desenvolvida especificamente para trazer de volta a experiência clássica do YouTube de 2012 em dispositivos com Android legado (como o Samsung Galaxy Tab 2 e semelhantes).
@@ -21,5 +25,5 @@ Este repositório armazena uma modificação visual e de tradução baseada no p
 
 Este projeto é uma modificação estética construída sobre o client funcional desenvolvido por **gohoski**.
 - Repositório Original: [://github.com](https://://github.com)
-- Licenciado sob a licença livre **WTFPL** (Do What the Fuck You Want to Public License, traduzindo: Licença Pública "Faça a Porra que Quiser" ).
+- Licenciado sob a licença livre **WTFPL** (Do What the Fuck You Want to Public License, traduzindo: Licença Pública "Faça a Porra que Quiser").
 
