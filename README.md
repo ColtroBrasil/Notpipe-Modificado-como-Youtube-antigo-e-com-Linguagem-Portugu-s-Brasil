@@ -24,6 +24,6 @@ Este repositório armazena uma modificação visual e de tradução baseada no p
 ## 📜 Licença e Créditos
 
 Este projeto é uma modificação estética construída sobre o client funcional desenvolvido por **gohoski**.
-- Repositório Original: [https://github.com/gohoski/notpipe)
+- Repositório Original: https://github.com/gohoski/notpipe
 - Licenciado sob a licença livre **WTFPL** (Do What the Fuck You Want to Public License, traduzindo: Licença Pública "Faça a Porra que Quiser").
 
