@@ -9,15 +9,14 @@ Este repositório armazena uma modificação visual e de tradução baseada no p
 ## ✨ Modificações Realizadas
 
 - **Interface Retrô Completa:** Transplante e substituição manual dos ícones modernos de Like, Dislike e Compartilhar pelos ícones cinzas originais do app de 2012.
-- **Logotipo Clássico:** Ícone principal do aplicativo alterado para a clássica TV de tubo vintage e logotipo horizontal inserido na barra superior.
+- **Logotipo Clássico:** Ícone principal do aplicativo alterado para o ícone do App de 2012, também modificado na barra superior.
 - **Gerenciamento de Instâncias Amigável:** Tradução e adaptação da string dinâmica de troca de servidores para exibir um aviso útil e intuitivo na tela do player.
-- **Otimização Extrema:** Testado e validado rodando frio com consumo baixíssimo de apenas ~26 MB de memória RAM, evitando superaquecimento e travamentos gerais no sistema de áudio/câmera (Kernel Panic) comuns em outros clients antigos como o SkyTube Legacy.
+- **Otimização Extrema:** Testado e validado rodando frio com consumo baixíssimo de apenas ~26 MB de memória RAM, evitando superaquecimento e travamentos gerais no sistema de áudio/câmera comuns em outros clients antigos como o SkyTube Legacy.
 
 ## 🚀 Como Instalar
 
 1. Baixe o arquivo "YouTube_2012_Legacy_PTBR.apk, disponibilizado na seção de Releases deste projeto.
-2. Caso possua uma versão padrão do NotPipe instalada no seu dispositivo, desinstale-a primeiro para evitar conflitos de assinatura. Caso tenha ele instalado, o
-3. Android pode devolver o aviso "Como o pacote tem um conflito com um pacote já existente, o App não foi instalado.".
+2. Caso possua uma versão padrão do NotPipe instalada no seu dispositivo, desinstale-a primeiro para evitar conflitos de assinatura. Caso tenha ele instalado, o Android pode devolver o aviso "Como o pacote tem um conflito com um pacote já existente, o App não foi instalado.".
 4. Transfira o APK para o seu dispositivo antigo via cabo USB, cartão SD ou Bluethooth.
 5. Instale e abra o aplicativo.
 
@@ -25,5 +24,5 @@ Este repositório armazena uma modificação visual e de tradução baseada no p
 
 Este projeto é uma modificação estética construída sobre o client funcional desenvolvido por **gohoski**.
 - Repositório Original: https://github.com/gohoski/notpipe
-- Licenciado sob a licença livre **WTFPL** (Do What the Fuck You Want to Public License, traduzindo: Licença Pública "Faça a Porra que Quiser").
+- Licenciado sob a licença livre **WTFPL** (Do What the Fuck You Want to Public License, traduzindo:"Faça a Porra que Quiser").
 
